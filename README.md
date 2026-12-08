@@ -5,6 +5,8 @@ spin in the background.
 
 ![](.github/earth_dragging.gif)
 
+---
+
 ## Changelog
 
 v0.2.1:
